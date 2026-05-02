@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>GameConnect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="login-screen" class="login">
+  <h2>🎮 GameConnect</h2>
+  <input id="username" placeholder="Digite seu nome">
+  <button onclick="login()">Entrar</button>
+</div>
+
+<!-- APP -->
+<div id="app" style="display:none;">
+
+  <div class="container">
+
+    <aside class="sidebar">
+      <h2>🎮 GameConnect</h2>
+      <a href="#">Home</a>
+    </aside>
+
+    <main class="content">
+
+      <h3 id="welcome"></h3>
+
+      <input id="search" class="search" placeholder="🔍 Buscar jogos ou lives...">
+
+      <div class="grid">
+
+        <div class="card">
+          <img src="https://picsum.photos/300/150?1">
+          <h3>FPS AO VIVO</h3>
+          <button class="open-live">Assistir</button>
+          <button onclick="like(this)">❤️ Curtir</button>
+        </div>
+
+        <div class="card">
+          <img src="https://picsum.photos/300/150?2">
+          <h3>RPG ÉPICO</h3>
+          <button class="open-live">Assistir</button>
+          <button onclick="like(this)">❤️ Curtir</button>
+        </div>
+
+      </div>
+
+    </main>
+
+  </div>
+
+</div>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-box">
+    <span onclick="closeModal()">✖</span>
+    <div id="modal-content"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
